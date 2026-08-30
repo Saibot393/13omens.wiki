@@ -4,8 +4,8 @@ The following is a list of keys that can be changed relatively safely. There are
 
 #### Basic keys
 Several pc attribute keys can be set or changed using active effects:
-* `system.maxwounds`: Modify the maximum amount of wounds a pc can have before dying
-* `system.selectablegearcount`: Modify the amount of selectable gear a character can select
+* `system.maxwounds`: Modify the maximum number of wounds a pc can have before dying
+* `system.selectablegearcount`: Modify the number of selectable gear, a character can select
 * `system.cheatdeathamount`:
   * `.perstory`: Number of times a pc can cheat death per story
   * `.peract`: Number of times a pc can cheat death per act
@@ -25,6 +25,6 @@ The chosen key path can then be finished by several different keys:
 * `woundthreshold`: The minimum number an omen die has to roll to afflict a wound
 * `strainthreshold`: The minimum number an omen die has to roll to afflict a strain
 * `rollbehaviour.`:
-  * `redrawomendice`: How often drawn omen dice can be redrawn (and rerolled)
-  * `rerolls`: How often the drawn dice can be rerolled
-  * `flawhnl`: If this check is rolled with flaws, the lowest and the highest dice are used for the result, instead of the lowest two
+  * `redrawomendice`: The number of time omen dice can be redrawn (and rerolled)
+  * `rerolls`: The number of times the drawn dice can be rerolled
+  * `flawhnl`: A boolean to set that if this check is rolled with flaws, the lowest and the highest dice are used for the result, instead of the lowest two
