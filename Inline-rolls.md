@@ -29,4 +29,11 @@ The roll config allows you to specify certain roll options. They are specified i
   * As a short hand you can also add omen flaws as such `@check[courage|{omenflaws : ["Flaw 1"], flaws : ["Flaw 2"]}]`
   * To quickly add a generic omen flaw you can also use `@check[courage|{omenflaw : true}]`
 * `edges`: Spacifies an array of edges for the check, the same as flaws: `@check[courage|{edges: ["Edge 1", "Edge 2"]}]` (the flaw names have to be put in `""`)
-* `strain`: If the 
+* `strain`: To add a strain to a check: `@check[courage|{strain : true}]`
+* `ignoreStrain`: To ignore strain on a check: `@check[courage|{ignoreStrain : true}]`
+* `targetNumber`: To set the target number for a check: `@check[courage|{targetNumber : 0}]`
+* `taskDifficulty`: To set the task difficulty of the check: `@check[courage|{taskDifficulty : 2}]`
+  * You can also use the following words instead of numbers for the task difficulty: `veryeasy`, `easy`, `average`, `hard`, `veryhard`
+* `taskRisk`: To set the risk of the check, possibilities being `harmless`, `normal`, `risky`, for example: `@check[courage|{taskRisk : risky}]`
+* `woundThreshold`: To set the minimum face on omen dice that cause wounds (default is current act), example: `@check[courage|{woundThreshold: 6}]`
+* `strainThreshold`: To set the minimum face on omen dice that cause strains (default is current act), example: `@check[courage|{strainThreshold : 6}]`
