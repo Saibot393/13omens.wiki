@@ -41,3 +41,8 @@ The roll config allows you to specify certain roll options. They are specified i
   * `redrawomendice`: How often the drawn omen dice can be redrawn (new dice will be rerolled): `@check[courage|{rollbehaviour : {redrawomendice: 1}}]`
   * `rerolls`: How often the dice can be rerolled (rerolls will create a new roll and leave the old roll): `@check[courage|{rollbehaviour : {rerolls: 1}}]`
   * `flawhnl`: If this check is rolled with flaws, instead of using the lowest two results, the highest and the lowest roll will be used: `@check[courage|{rollbehaviour : {flawhnl: true}}]`
+
+For common options there is also short hand:
+* `omenflaw` : `of`
+* `taskDifficulty` : `tD`
+* `taskRisk` : `tR`
