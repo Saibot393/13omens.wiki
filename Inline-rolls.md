@@ -24,5 +24,9 @@ If no roll name is specified, the check will default to "Aspects check" or repla
 ### Roll config
 The roll config allows you to specify certain roll options. They are specified in JSON format, so follow a pattern of `{key : value}`. Other than normal JSON, you do not need to put the keys and values in `""`. Allowed keys are listed below, an arbitrary number of them may be combined:
 
-- 
-
+* `flaws`: Specifies an array of flaws for the check, example: `@check[courage|{flaws : ["Flaw 1", "Flaw 2"]}]` (the flaw names have to be put in `""`)
+  * You can also mark certain flaws as omen flaw as such: `@check[courage|{flaws : [{name : "Flaw 1", isomen : true}, "Flaw 2"]}]`
+  * As a short hand you can also add omen flaws as such `@check[courage|{omenflaws : ["Flaw 1"], flaws : ["Flaw 2"]}]`
+  * To quickly add a generic omen flaw you can also use `@check[courage|{omenflaw : true}]`
+* `edges`: Spacifies an array of edges for the check, the same as flaws: `@check[courage|{edges: ["Edge 1", "Edge 2"]}]` (the flaw names have to be put in `""`)
+* `strain`: If the 
