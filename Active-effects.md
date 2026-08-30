@@ -4,11 +4,11 @@ The following is a list of keys that can be changed relatively safely. There are
 
 #### Basic keys
 Several pc attribute keys can be set or changed using active effects:
-* `system.maxwounds`: Modify the maximum number of wounds a pc can have before dying
-* `system.selectablegearcount`: Modify the number of selectable gear, a character can select
+* `system.maxwounds`: Modify the maximum _number_ of wounds a pc can have before dying
+* `system.selectablegearcount`: Modify the _number_ of selectable gear, a character can select
 * `system.cheatdeathamount`:
-  * `.perstory`: Number of times a pc can cheat death per story
-  * `.peract`: Number of times a pc can cheat death per act
+  * `.perstory`: _Number_ of times a pc can cheat death per story
+  * `.peract`: _Number_ of times a pc can cheat death per act
 
 #### Aspect keys
 It is also possible to influence the roll behaviour of certain aspect checks via active effects.
@@ -19,12 +19,12 @@ To affect a specific aspect `aspectName` of a certain `group` (`core` or `story`
 The system will combine all matching key paths for an aspect. Courage for example is affected by the `general`, the 'core.general' and the `core.courage` paths.
 
 The chosen key path can then be finished by several different keys:
-* `addflaws`: An array of strings that are interpreted as flaw names for the check
-* `addedges`: An array of strings that are interpreted as edge names for the check
-* `nostrain`: A boolean to ignore strain on this check
-* `woundthreshold`: The minimum number an omen die has to roll to afflict a wound
-* `strainthreshold`: The minimum number an omen die has to roll to afflict a strain
+* `addflaws`: An _array of strings_ that are interpreted as flaw names for the check
+* `addedges`: An _array of strings_ that are interpreted as edge names for the check
+* `nostrain`: A _boolean_ to ignore strain on this check
+* `woundthreshold`: The minimum _number_ an omen die has to roll to afflict a wound
+* `strainthreshold`: The minimum _number_ an omen die has to roll to afflict a strain
 * `rollbehaviour.`:
-  * `redrawomendice`: The number of time omen dice can be redrawn (and rerolled)
-  * `rerolls`: The number of times the drawn dice can be rerolled
-  * `flawhnl`: A boolean to set that if this check is rolled with flaws, the lowest and the highest dice are used for the result, instead of the lowest two
+  * `redrawomendice`: The _number_ of time omen dice can be redrawn (and rerolled)
+  * `rerolls`: The *number* of times the drawn dice can be rerolled
+  * `flawhnl`: A _boolean_ to set that if this check is rolled with flaws, the lowest and the highest dice are used for the result, instead of the lowest two
