@@ -35,8 +35,8 @@ The roll config allows you to specify certain roll options. They are specified i
 * `taskDifficulty`: To set the task difficulty of the check: `@check[courage|{taskDifficulty : 2}]`
   * You can also use the following words instead of numbers for the task difficulty: `veryeasy`, `easy`, `average`, `hard`, `veryhard`
 * `taskRisk`: To set the risk of the check, possibilities being `harmless`, `normal`, `risky`, for example: `@check[courage|{taskRisk : risky}]`
-* `woundThreshold`: To set the minimum face on omen dice that cause wounds (default is current act), example: `@check[courage|{woundThreshold: 6}]`
-* `strainThreshold`: To set the minimum face on omen dice that cause strains (default is current act), example: `@check[courage|{strainThreshold : 6}]`
+* `woundThreshold`: To set the minimum face on omen dice that can cause wounds (default is current act), example: `@check[courage|{woundThreshold: 6}]`
+* `strainThreshold`: To set the minimum face on omen dice that can cause strains (default is current act), example: `@check[courage|{strainThreshold : 6}]`
 * `rollbehaviour`: Allows for certain ways the roll works to be modified, multiple options can be combined:
   * `redrawomendice`: How often the drawn omen dice can be redrawn (new dice will be rerolled): `@check[courage|{rollbehaviour : {redrawomendice: 1}}]`
   * `rerolls`: How often the dice can be rerolled (rerolls will create a new roll and leave the old roll): `@check[courage|{rollbehaviour : {rerolls: 1}}]`
