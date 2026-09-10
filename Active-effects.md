@@ -2,7 +2,7 @@ Active effects can be added to perks. The active effects will only be applied to
 
 The following is a list of keys that can be changed relatively safely. There are more keys that should only be changed if you know what you do (e.g. if you know how to find them) and other keys (e.g. `_activeact`) that will not influence the actors behaviour but might come in handy to calculate other values (i.e. setting the value to `@_activeact`), they should be treated as read only.
 
-#### Basic keys
+### Basic keys
 Several pc attribute keys can be set or changed using active effects:
 * `system.maxwounds`: Modify the maximum _number_ of wounds a pc can have before dying
 * `system.selectablegearcount`: Modify the _number_ of selectable gear, a character can select
@@ -10,7 +10,7 @@ Several pc attribute keys can be set or changed using active effects:
   * `.perstory`: _Number_ of times a pc can cheat death per story
   * `.peract`: _Number_ of times a pc can cheat death per act
 
-#### Aspect keys
+### Aspect keys
 It is also possible to influence the roll behaviour of certain aspect checks via active effects.
 Depending on the exact path you use, you can either affect all aspects (`system.aspectrollmodifiers.general.`), all core aspects (`system.aspectrollmodifiers.core.general.`), all story aspects (`system.aspectrollmodifiers.story.general.`) or a specific aspect.
 
