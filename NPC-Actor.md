@@ -23,3 +23,9 @@ As this is a enriched text field, it allows you to write [inline checks](https:/
 Also note, that players can only read secret sections here if they are revealed.
 
 ## Inventory
+
+This tab allows for the NPCs gear to be configured
+
+<img width="566" height="531" alt="grafik" src="https://github.com/user-attachments/assets/d3e9afc4-ad83-43d0-a110-eed61c9a3410" />
+
+Here gear can be created using the "+" in the title, their quantity can be changed, and they can be removed. Clicking on the title will open the gear sheet while the chat bubble that shows up hovering the title allows the gear card to be posted to the chat.
