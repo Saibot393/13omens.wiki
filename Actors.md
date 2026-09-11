@@ -40,7 +40,7 @@ The story tab allows for notes and story plans to be organised
 
 <img width="566" height="565" alt="grafik" src="https://github.com/user-attachments/assets/f6d4b637-c4b7-489d-8627-ab260aed76a9" />
 
-For each act a sub tab is included. Each tab has small easy to edit notes section where the GM can track the stories development. For more elaborate plans, notes or outlines a story section is provided below which allows for enriched text. So you could for example write [inline checks](https://github.com/Saibot393/13omens/wiki/Inline-checks) here, include images or refer to NPCs drag and dropping their actor here.
+For each act a sub tab is included. Each tab has small easy to edit notes section where the GM can track the stories development. For more elaborate plans, notes or outlines a story section is provided below which allows for enriched text. So you could for example write [inline checks](https://github.com/Saibot393/13omens/wiki/Inline-checks) here, include images or refer to NPCs by drag & dropping their actor here.
 
 The tab of the active act will always be coloured red.
 
