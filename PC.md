@@ -24,7 +24,7 @@ The character tab includes the aspects, perks and gears of the character. Most o
 
 <img width="576" height="404" alt="grafik" src="https://github.com/user-attachments/assets/d0997c2a-29f3-40e8-be33-7c6692eb5019" />
 
-
+Here a player can set their aspect ratings for both the core and the story aspects. The target numbers (TN) will be updated automatically. For each aspect the strain can be set or removed. In case of the story aspects one aspects will automatically be set to "Great" depending on the chosen archetype. The names of the story aspects will be set the moment the PC is added to a story.
 
 ### Perks
 
