@@ -30,9 +30,11 @@ Here a player can set their aspect ratings for both the core and the story aspec
 
 <img width="576" height="240" alt="grafik" src="https://github.com/user-attachments/assets/7fd59b95-b8aa-4486-8f59-0fc1acd6d85c" />
 
-Here the perks can be picked. Eventhough the maximum of pickable perks is displayed at the top, the maximum is not automatically enforced. Once a perk is picked a black "Use" button will appear behind the description including the number of uses left, assuming the perk has maximum number of uses per story or act. Perks that are not picked will be hidden once the story is no longer in the prologue.
+Here the perks can be picked. Eventhough the maximum of pickable perks is displayed at the top, the maximum is not automatically enforced. Once a perk is picked a black "Use" button will appear behind the description including the number of uses left, assuming the perk has maximum number of uses per story or act. A host can restore uses by hovering the use button and clicking the "+". Perks that are not picked will be hidden once the story is no longer in the prologue.
 
 External perks can also be added here via drag & drop and removed using the "x" next to the name that appears when hovering the perk.
+
+[Active effects](https://github.com/Saibot393/13omens/wiki/Active-effects) of perks only affect a PC if they are picked and have uses left.
 
 ### Gear
 
