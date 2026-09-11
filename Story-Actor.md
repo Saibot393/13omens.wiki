@@ -1,9 +1,9 @@
-## Story
+# Story
 The story actor should be considered the game hub. In most cases it is the first actor you want to create when planning or starting a new story. 
 
 Only the GM should ever own a story actor, though it can be useful to let players observe this actor. A player observing a story actor will only see basic information like name, portrait, current act, omen dice and dice bag.
 
-### Header
+## Header
 The header includes the basic information like the portrait, the title and the current act.
 
 <img width="566" height="208" alt="grafik" src="https://github.com/user-attachments/assets/50dc18bf-1a7e-47c6-8e39-75c5b2783933" />
@@ -17,25 +17,25 @@ Also note the bordered section below the "Prologue" in the screenshot. This sect
   - The thresholds can be defined below, for acts II and III, the story will always try to progress to act I the moment the a omen dice is added to the dice bag
 - Add die on act start: If, as the rules describe, a omen dice should be added to the dice bag when act II or act III starts.
 
-### Game
+## Game
 The game tab includes most controls a Host needs to setup a story and progress it.
 
 <img width="565" height="566" alt="grafik" src="https://github.com/user-attachments/assets/f41868ae-dc25-4313-9e90-a8fe89ee1864" />
 
-#### Dice
+### Dice
 Here the omen dice the Host has left to add to the dice bag and the current configuration of the dice bag are displayed. The host can add omen dice to the dice bag or romove them from there using the red arrows.
 
-#### Aspects & Archetypes
+### Aspects & Archetypes
 This is one of the most important areas for the setup. The host can enter the 5 story aspects, setup the archetypes and configure each archetypes "Great" aspect. Aspects can be added either by clicking the "+" next to the title or by drag & dropping an archetype onto the sheet. 
 
 Note here that the order of the story aspects should not be changed once the story is setup as many thing refere to them by the position in this list.
 
-#### Players
+### Players
 
 Here the host can add player characters to the story and observe their current state. The characters name, archetype and wound status are displayed here. Using the button at the top right allows the host to auto populate the characters by creating a PC actor for every player in the current world in the stories directory. The created PC actors will be automatically owned by the coresponding player. 
 Clicking a characters name here will open the characters sheet.
 
-### Story
+## Story
 The story tab allows for notes and story plans to be organised
 
 <img width="566" height="565" alt="grafik" src="https://github.com/user-attachments/assets/f6d4b637-c4b7-489d-8627-ab260aed76a9" />
