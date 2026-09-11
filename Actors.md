@@ -32,7 +32,7 @@ Note here that the order of the story aspects should not be changed once the sto
 
 #### Players
 
-Here the host can add player characters to the story and observe their current state. The characters name, archetype and wound status are displayed here. Using the button at the top right allows the host to auto populate the characters by creating a pc actor for every player in the current world in the stories directory. The created pc actors will be automatically owned by the coresponding player. 
+Here the host can add player characters to the story and observe their current state. The characters name, archetype and wound status are displayed here. Using the button at the top right allows the host to auto populate the characters by creating a PC actor for every player in the current world in the stories directory. The created PC actors will be automatically owned by the coresponding player. 
 Clicking a characters name here will open the characters sheet.
 
 ### Story
@@ -42,7 +42,7 @@ The story tab allows for notes and story plans to be organised
 
 For each act a sub tab is included. Each tab has small easy to edit notes section where the GM can track the stories development. For more elaborate plans, notes or outlines a story section is provided below which allows for enriched text. So you could for example write [inline checks](https://github.com/Saibot393/13omens/wiki/Inline-checks) here, include images or refer to NPCs drag and dropping their actor here.
 
-The tab of the active act will always be colored red.
+The tab of the active act will always be coloured red.
 
 ## Player Character (PC)
 
