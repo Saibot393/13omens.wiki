@@ -15,7 +15,7 @@ Once the story is in **active play**, i.e. you are no longer in the prologue, al
 Also note the bordered section below the "Prologue" in the screenshot. This section will only show up during the prologue and only if the host hovers over the act name. Here you can adjust some progress rules for the acts:
 - Auto progress: Progress to next act once the omen dice in play reach the specified threshold. The host still has to confirm the progress via a popup.
   - The thresholds can be defined below, for acts II and III, the story will always try to progress to act I the moment the a omen dice is added to the dice bag
-  - Add die on act start: If, as the rules describe, a omen dice should be added to the dice bag when act II or act III starts.
+- Add die on act start: If, as the rules describe, a omen dice should be added to the dice bag when act II or act III starts.
 
 ### Game
 The game tab includes most controls a Host needs to setup a story and progress it.
