@@ -45,3 +45,24 @@ At the top the player can select the optional gear they want to pick. The respec
 At the bottom the inventory is shown. Items can be added by using the "+" in the title or by drag & dropping items onto the sheet. Gear can be broken or repaired using the symbols to the right or removed using the "x". The gear sheet can be opened by clicking the name or posted to the sheet using the chat bubble symbol that show up when hovering the name.
 
 ## Background
+
+The background tab allows for notes and texts regarding the ongoing story to be saved. Most fields allow for enriched text, so you could for example write [inline checks](https://github.com/Saibot393/13omens/wiki/Inline-checks), include images or refer to NPCs by drag & dropping their actor here.
+
+All fields execept the note will snychronise to the corresponding archetype background fields, when an archetype is chosen.
+
+<img width="566" height="842" alt="grafik" src="https://github.com/user-attachments/assets/915bee2c-b6bf-4021-8d68-6c15f8e37f34" />
+
+### Description
+This field is intended for the basic archetype specific informations a character should have about the story
+
+### Goal
+This field should contain some basic archetype specific goals the character might have in this story
+
+### Notes
+A field the player can freely edit to take notes during the story. Its height can be freely adjusted.
+
+### Possible Personality Traits
+This field should contain some text to help the player build their character. This is the only field in the background tab that can only be edited by the host. It will vanish once the story start.
+
+### Relations
+The background tab also includes a field to describe the relation to the other archetypes this story includes. These fields should help the player gain a first idea of how their character might work with the other characters.
