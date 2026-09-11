@@ -18,10 +18,23 @@ Not the small bordered box below. This box will only show up if the host hovers 
 
 ## Character
 
+The character tab includes the aspects, perks and gears of the character. Most of the following things can only be edited while the story is in prologue and will be locked once act I starts.
+
 ### Aspects
+
+<img width="576" height="404" alt="grafik" src="https://github.com/user-attachments/assets/d0997c2a-29f3-40e8-be33-7c6692eb5019" />
+
+
 
 ### Perks
 
+<img width="576" height="240" alt="grafik" src="https://github.com/user-attachments/assets/7fd59b95-b8aa-4486-8f59-0fc1acd6d85c" />
+
+
 ### Gear
+
+<img width="576" height="222" alt="grafik" src="https://github.com/user-attachments/assets/7e474294-c601-4c7d-a9e7-81c99e0275b3" />
+
+
 
 ## Background
