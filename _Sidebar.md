@@ -1,5 +1,6 @@
 ## Actors:
 * [Story](https://github.com/Saibot393/13omens/wiki/Story-Actor)
+* [PC](https://github.com/Saibot393/13omens/wiki/PC-Actor)
 
 ## Other:
 * [Inline checks](https://github.com/Saibot393/13omens/wiki/Inline-checks)
