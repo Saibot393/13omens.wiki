@@ -30,3 +30,4 @@ The chosen key path can then be finished by several different keys:
   * `redrawomendice`: The _number_ of time omen dice can be redrawn (and rerolled)
   * `rerolls`: The *number* of times the drawn dice can be rerolled
   * `flawhnl`: A _boolean_ to set that if this check is rolled with flaws, the lowest and the highest dice are used for the result, instead of the lowest two
+  * `edgehnl`: A _boolean_ to set that if this check is rolled with edges, the lowest and the highest dice are used for the result, instead of the highest two
