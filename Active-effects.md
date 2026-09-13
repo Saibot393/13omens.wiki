@@ -8,6 +8,9 @@ The following is a list of keys that can be changed relatively safely. There are
 Several pc attribute keys can be set or changed using active effects:
 * `system.maxwounds`: Modify the maximum _number_ of wounds a pc can have before dying
 * `system.selectablegearcount`: Modify the _number_ of selectable gear, a character can select
+* `system.postselectgearcount`: Gives players the option to select gear even after the game begins (after the prologue)
+  * `perstory`: _Number_ of times a pc can do this per story
+  * `peract`: _Number_ of times a pc can do this per act
 * `system.cheatdeathamount`:
   * `.perstory`: _Number_ of times a pc can cheat death per story
   * `.peract`: _Number_ of times a pc can cheat death per act
