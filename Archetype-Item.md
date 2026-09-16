@@ -18,7 +18,7 @@ This section defines most of the game play relevant properties of an archetype.
 
 ### Perks
 
-This section allows you to create [perks](https://github.com/Saibot393/13omens/wiki/Perk) and set how many perks a character may take. You can create perks either directly here using the "+" or drag & drop perk items here to add them to the archetype. You can remove perks using the "x" next to the name that shows up when you hover over it. Clicking the name opens the perk sheet.
+This section allows you to create [perks](https://github.com/Saibot393/13omens/wiki/Perk-Item) and set how many perks a character may take. You can create perks either directly here using the "+" or drag & drop perk items here to add them to the archetype. You can remove perks using the "x" next to the name that shows up when you hover over it. Clicking the name opens the perk sheet.
 
 ### Gear
 
