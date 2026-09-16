@@ -1,8 +1,8 @@
-## Perk Items
+# Perk
 
 A perk is normally part of an [archetype](https://github.com/Saibot393/13omens/wiki/Archetype-Item) though it can exist as a standalone item.
 
-### Header
+## Header
 
 The section for the basic perk settings.
 
@@ -10,7 +10,7 @@ The section for the basic perk settings.
 
 Other than the name and portrait of the perk, you can also define how many uses the perk has. You can define the uses section either as passive, per act, per story, per character (adapts to all character of the story the perk is present in), or per custom. The uses automatically reset according to their "per" setting type or can manually be reset by the Host.
 
-### Description
+## Description
 
 A basic rule description of the perk.
 
@@ -18,7 +18,7 @@ A basic rule description of the perk.
 
 The description accepts enhanced text, so you for example add [inline checks](https://github.com/Saibot393/13omens/wiki/Inline-checks). It will be displayed on the [archetype](https://github.com/Saibot393/13omens/wiki/Archetype-Item) and on the [player character](https://github.com/Saibot393/13omens/wiki/PC-Actor) sheet.
 
-### Active Effects
+## Active Effects
 
 This (optional) section allows you to automate some of the perks effects.
 
