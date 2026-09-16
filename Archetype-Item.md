@@ -18,11 +18,11 @@ This section defines most of the game play relevant properties of an archetype.
 
 ### Perks
 
-This section allows you to create perks and set how many perks a character may take. You can create perks either directly here using the "+" or drag & drop perk items here to add them to the archetype. You can remove perks using the "x" next to the name that shows up when you hover over it.
+This section allows you to create perks and set how many perks a character may take. You can create perks either directly here using the "+" or drag & drop perk items here to add them to the archetype. You can remove perks using the "x" next to the name that shows up when you hover over it. Clicking the name opens the perk sheet.
 
 ### Gear
 
-Here you can create gear associated with this archetype using "+" or drag and drop gear here to add it. Created gear is added to the selectable gear by default, you can add it to the guaranteed using either drag & drop or by shift+clicking it, or return it to the selectable section the very same way. You can also set how many of the selectable gear a player can select. You can remove gear using the "x" next to the name that shows up when you hover over it.
+Here you can create gear associated with this archetype using "+" or drag and drop gear here to add it. Created gear is added to the selectable gear by default, you can add it to the guaranteed using either drag & drop or by shift+clicking it, or return it to the selectable section the very same way. You can also set how many of the selectable gear a player can select. You can remove gear using the "x" next to the name that shows up when you hover over it. Clicking the name opens the gear sheet.
 
 ## Background
 
