@@ -1,6 +1,6 @@
 # Active effects
 
-Active effects can be added to perks. The active effects will only be applied to the player character if the perk has been picked (check mark to the top right) and has uses left (or is passive).
+Active effects can be added to [perks](https://github.com/Saibot393/13omens/wiki/Perk). The active effects will only be applied to the player character if the perk has been picked (check mark to the top right) and has uses left (or is passive).
 
 The following is a list of keys that can be changed relatively safely. There are more keys that should only be changed if you know what you do (e.g. if you know how to find them) and other keys (e.g. `_activeact`) that will not influence the actors behaviour but might come in handy to calculate other values (i.e. setting the value to `@_activeact`), they should be treated as read only.
 
