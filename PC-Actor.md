@@ -10,7 +10,7 @@ The header shows the basic character information such as portrait, name, traits,
 
 The story can not be set directly from the character sheet, instead the character actor has to be dropped onto a story sheet by the host to connect it.
 
-The archetype automatically offers all unpicked archetypes the story contains. Alternatively an archetype item can be dropped onto the sheet to add an external archetype. To remove such an archetype hover over it in the header and click the "x".
+The [archetype](https://github.com/Saibot393/13omens/wiki/Archetype-Item) automatically offers all unpicked archetypes the story contains. Alternatively an archetype item can be dropped onto the sheet to add an external archetype. To remove such an archetype hover over it in the header and click the "x".
 
 The wound bar at the top right symbolises the current health state of the PC. Normal unfilled wounds be displayed in white, omen dice (i.e. taken wounds) will be displayed in red and safe dice gained from "cheat death" will be displayed in black. The face will match the dice that caused the state.
 
@@ -30,7 +30,7 @@ Here a player can set their aspect ratings for both the core and the story aspec
 
 <img width="576" height="240" alt="grafik" src="https://github.com/user-attachments/assets/7fd59b95-b8aa-4486-8f59-0fc1acd6d85c" />
 
-Here the perks can be picked. Eventhough the maximum of pickable perks is displayed at the top, the maximum is not automatically enforced. Once a perk is picked a black "Use" button will appear behind the description including the number of uses left, assuming the perk has maximum number of uses per story or act. A host can restore uses by hovering the use button and clicking the "+". Perks that are not picked will be hidden once the story is no longer in the prologue.
+Here the [perks](https://github.com/Saibot393/13omens/wiki/Perk-Item) can be picked. Eventhough the maximum of pickable perks is displayed at the top, the maximum is not automatically enforced. Once a perk is picked a black "Use" button will appear behind the description including the number of uses left, assuming the perk has maximum number of uses per story or act. A host can restore uses by hovering the use button and clicking the "+". Perks that are not picked will be hidden once the story is no longer in the prologue.
 
 External perks can also be added here via drag & drop and removed using the "x" next to the name that appears when hovering the perk.
 
@@ -40,9 +40,9 @@ External perks can also be added here via drag & drop and removed using the "x" 
 
 <img width="576" height="222" alt="grafik" src="https://github.com/user-attachments/assets/7e474294-c601-4c7d-a9e7-81c99e0275b3" />
 
-At the top the player can select the optional gear they want to pick. The respective item will automatically be added to the inventory at the bottom or be removed when the gear is selected or the selection is removed. This section will be hidden once the story leaves the prologue.
+At the top the player can select the optional [gear](https://github.com/Saibot393/13omens/wiki/Gear-Item) they want to pick. The respective item will automatically be added to the inventory at the bottom or be removed when the gear is selected or the selection is removed. This section will be hidden once the story leaves the prologue.
 
-At the bottom the inventory is shown. Items can be added by using the "+" in the title or by drag & dropping items onto the sheet. Gear can be broken or repaired using the symbols to the right or removed using the "x". The gear sheet can be opened by clicking the name or posted to the sheet using the chat bubble symbol that show up when hovering the name.
+At the bottom the inventory is shown. Gear can be added by using the "+" in the title or by drag & dropping gear onto the sheet. Gear can be broken or repaired using the symbols to the right or removed using the "x". The gear sheet can be opened by clicking the name or posted to the sheet using the chat bubble symbol that show up when hovering the name.
 
 ## Background
 
