@@ -22,7 +22,7 @@ This section allows you to create [perks](https://github.com/Saibot393/13omens/w
 
 ### Gear
 
-Here you can create [gear](https://github.com/Saibot393/13omens/wiki/Gear-Items) associated with this archetype using "+" or drag and drop gear here to add it. Created gear is added to the selectable gear by default, you can add it to the guaranteed using either drag & drop or by shift+clicking it, or return it to the selectable section the very same way. You can also set how many of the selectable gear a player can select. You can remove gear using the "x" next to the name that shows up when you hover over it. Clicking the name opens the gear sheet.
+Here you can create [gear](https://github.com/Saibot393/13omens/wiki/Gear-Item) associated with this archetype using "+" or drag and drop gear here to add it. Created gear is added to the selectable gear by default, you can add it to the guaranteed using either drag & drop or by shift+clicking it, or return it to the selectable section the very same way. You can also set how many of the selectable gear a player can select. You can remove gear using the "x" next to the name that shows up when you hover over it. Clicking the name opens the gear sheet.
 
 ## Background
 
