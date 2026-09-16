@@ -3,6 +3,9 @@
 * [PC](https://github.com/Saibot393/13omens/wiki/PC-Actor)
 * [NPC](https://github.com/Saibot393/13omens/wiki/NPC-Actor)
 
+## Items:
+* [Archetype](https://github.com/Saibot393/13omens/wiki/Archetype-Item)
+
 ## Other:
 * [Inline checks](https://github.com/Saibot393/13omens/wiki/Inline-checks)
 * [Active Effects](https://github.com/Saibot393/13omens/wiki/Active-effects)
