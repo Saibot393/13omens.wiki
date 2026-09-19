@@ -26,6 +26,8 @@ The system will combine all matching key paths for an aspect. Courage for exampl
 The chosen key path can then be finished by several different keys:
 * `addflaws`: An _array of strings_ that are interpreted as flaw names for the check
 * `addedges`: An _array of strings_ that are interpreted as edge names for the check
+* 'ignoredflaws': The number of flaws that will be ignored for the check
+* 'ignorededges': The number of edges that will be ignored for the check
 * `nostrain`: A _boolean_ to ignore strain on this check
 * `woundthreshold`: The minimum _number_ an omen die has to roll to afflict a wound
 * `strainthreshold`: The minimum _number_ an omen die has to roll to afflict a strain
