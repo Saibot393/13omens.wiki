@@ -31,6 +31,8 @@ The roll config allows you to specify certain roll options. They are specified i
   * As a short hand you can also add omen flaws as such `@check[courage|{omenflaws : ["Flaw 1"], flaws : ["Flaw 2"]}]`
   * To quickly add a generic omen flaw you can also use `@check[courage|{omenflaw : true}]`
 * `edges`: Spacifies an array of edges for the check, the same as flaws: `@check[courage|{edges: ["Edge 1", "Edge 2"]}]` (the edge names have to be put in `""`)
+* `ignoredFlaws`: The number of flaws that will be ignored when the check is made: `@check[courage|{ignoredFlaws: 1}]`
+* `ignoredEdges`: The number of edges that will be ignored when the check is made: `@check[courage|{ignoredEdges: 1}]`
 * `strain`: To add a strain to a check: `@check[courage|{strain : true}]`
 * `ignoreStrain`: To ignore strain on a check: `@check[courage|{ignoreStrain : true}]`
 * `targetNumber`: To set the target number for a check: `@check[courage|{targetNumber : 0}]`
