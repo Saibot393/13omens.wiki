@@ -5,8 +5,8 @@
 
 ## Items:
 * [Archetype](https://github.com/Saibot393/13omens/wiki/Archetype-Item)
-* [Perk](https://github.com/Saibot393/13omens/wiki/Perk-Items)
-* [Gear](https://github.com/Saibot393/13omens/wiki/Gear-Items)
+* [Perk](https://github.com/Saibot393/13omens/wiki/Perk-Item)
+* [Gear](https://github.com/Saibot393/13omens/wiki/Gear-Item)
 
 ## Other:
 * [Inline checks](https://github.com/Saibot393/13omens/wiki/Inline-checks)
