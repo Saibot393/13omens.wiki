@@ -25,3 +25,7 @@ This (optional) section allows you to automate some of the perks effects.
 <img width="565" height="334" alt="grafik" src="https://github.com/user-attachments/assets/0bb45d6e-dd52-4246-9475-f51d76ece1fd" />
 
 Active effects can either be added by using the "+" or via drag & drop or be romved using the "x". The active effects configuration is opened by clicking the name. To see how you can define the active effects here, you can look at the [active effects](https://github.com/Saibot393/13omens/wiki/Active-effects) section.
+Each active effect added here has an "active" setting, options are:
+- [Default] "when uses left", the active effects gets applied if the perk has uses left (or is passive)
+- "when used up", the active effects gets applied if the perk has no uses left
+- "on next roll", if any of the active effects of this perks has this setting, a small dice symbol gets displayed to the left of the "Use" button. The button allows for the application of this active effect to be toggled. It gets deactivated automatically when a roll is made.
