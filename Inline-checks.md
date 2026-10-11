@@ -14,7 +14,7 @@ In text a check will look like this:
 ## Aspect
 The first and only required argument is the aspect. You can define them using their name, so for example, a **courage check** would look like this `@check[courage]`. Should their name include a white space " ", you need to replace it with a "_". Let's, for example, say your story has a **story aspect** named "Ghost Stormers Lore", you would need to write `@check[ghost_stormers_lore]`. 
 
-As the **story aspects** might be language dependent, you can also use their position in the story's spect list. Remember that in programming the first item is "0", so rolling a check for the first **story aspect** would look like `@check[0]`.
+As the **story aspects** might be language dependent, you can also use their position in the story's aspect list. Remember that in programming the first item is "0", so rolling a check for the first **story aspect** would look like `@check[0]`.
 
 Note that for **core checks** you should always use the English words (courage, evade, fight, luck, perception).
 
