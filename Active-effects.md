@@ -29,8 +29,8 @@ The chosen key path can then be finished by several different keys:
 * `ignoredflaws`: The _number_ of flaws that will be ignored for the check
 * `ignorededges`: The _number_ of edges that will be ignored for the check
 * `nostrain`: A _boolean_ to ignore strain on this check
-* `woundthreshold`: The minimum _number_ an omen die has to roll to afflict a wound
-* `strainthreshold`: The minimum _number_ an omen die has to roll to afflict a strain
+* `woundthreshold`: The maximum _number_ an omen die can roll to afflict a wound
+* `strainthreshold`: The maximum  _number_ an omen die can roll to afflict a strain
 * `rollbehaviour.`:
   * `redrawomendice`: The _number_ of time omen dice can be redrawn (and rerolled)
   * `rerolls`: The *number* of times the drawn dice can be rerolled
