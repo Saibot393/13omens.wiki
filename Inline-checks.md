@@ -46,7 +46,7 @@ The roll config allows you to specify certain roll options. They are specified i
   * `rerolls`: How often the dice can be rerolled (rerolls will create a new roll and leave the old roll): `@check[courage|{rollbehaviour : {rerolls: 1}}]`
   * `flawhnl`: If this check is rolled with flaws, instead of using the lowest two results, the highest and the lowest roll will be used: `@check[courage|{rollbehaviour : {flawhnl: true}}]`
   * `edgehnl`: If this check is rolled with edges, instead of using the highest two results, the highest and the lowest roll will be used: `@check[courage|{rollbehaviour : {edgehnl: true}}]`
-  * `flawignorethreshold`: All flaws are ignored if a number of wounds less than or equal to this value are unfilled by omen dice
+  * `flawignorethreshold`: All flaws are ignored if a number of wounds less than or equal to this value are unfilled by omen dice: `@check[courage|{rollbehaviour : {flawignorethreshold: 1}}]`
 
 For common options there is also short hand:
 * `omenflaw` : `of`
