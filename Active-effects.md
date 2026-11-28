@@ -36,3 +36,4 @@ The chosen key path can then be finished by several different keys:
   * `rerolls`: The *number* of times the drawn dice can be rerolled
   * `flawhnl`: A _boolean_ to set that if this check is rolled with flaws, the lowest and the highest dice are used for the result, instead of the lowest two
   * `edgehnl`: A _boolean_ to set that if this check is rolled with edges, the lowest and the highest dice are used for the result, instead of the highest two
+  * `flawignorethreshold`: All flaws are ignored if a number of wounds less than or equal to this value are unfilled by omen dice
